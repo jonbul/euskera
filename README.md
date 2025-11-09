@@ -62,10 +62,10 @@ Build and run the application using Docker:
 docker build -t euskera-app .
 
 # Run the container
-docker run -d -p 8080:80 --name euskera euskera-app
+docker run -d -p 5173:5173 --name euskera euskera-app
 ```
 
-The application will be available at `http://localhost:8080`.
+The application will be available at `http://localhost:5173`.
 
 To stop and remove the container:
 ```sh
@@ -82,7 +82,7 @@ services:
   web:
     build: .
     ports:
-      - "8080:80"
+      - "5173:5173"
     restart: unless-stopped
 ```
 
