@@ -1,0 +1,38 @@
+{
+  "app.title": "Ikasi Euskara - Aditz trinkoak",
+  "app.intro": "NOR eta NORK aditz trinkoen formak ikasi eta praktikatzeko orrialdea (orainaldia eta lehenaldia). Aukeratu atala eta modua.",
+  "tabs.nor": "NOR",
+  "tabs.nork": "NORK",
+  "mode.study": "Ikastea",
+  "mode.practice": "Ariketa",
+  "controls.showAnswers": "Erantzunak erakutsi",
+  "table.pronouns": "Izenordainak",
+  "table.singular": "Singularra",
+  "table.plural": "Plurala",
+  "summary.correct": "Zuzenak: {correct} / {total}",
+  "summary.reset": "Berrezarri",
+  "footer.source": "Datu iturria: erabiltzaileak emandako formak. Azken eguneraketa 2025-11-09.",
+
+  "pronoun.Ni": "Ni",
+  "pronoun.Zu": "Zu",
+  "pronoun.Bera": "Bera",
+  "pronoun.Gu": "Gu",
+  "pronoun.Zuek": "Zuek",
+  "pronoun.Haiek": "Haiek",
+  "pronoun.Nik": "Nik",
+  "pronoun.Zuk": "Zuk",
+  "pronoun.Berak / Hurak": "Berak / Hurak",
+  "pronoun.Guk": "Guk",
+
+  "nor.orainaldia.title": "NOR - Aditz trinkoak (Orainaldia)",
+  "nor.lehenaldia.title": "NOR - Aditz trinkoak (Lehenaldia)",
+  "nork.orainaldia.ukan_eduki_jakin.title": "NORK - Aditz trinkoak (Orainaldia) - Ukan / Eduki / Jakin",
+  "nork.orainaldia.ekarri_eraman.title": "NORK - Aditz trinkoak (Orainaldia) - Ekarri / Eraman",
+  "nork.lehenaldia.ukan_eduki_jakin.title": "NORK - Aditz trinkoak (Lehenaldia) - Ukan / Eduki / Jakin",
+  "nork.lehenaldia.ekarri_eraman.title": "NORK - Aditz trinkoak (Lehenaldia) - Ekarri / Eraman",
+
+  "theme.label": "Gaia",
+  "theme.light": "Modu argia",
+  "theme.dark": "Modu iluna",
+  "theme.toggle": "Aldatu gaia"
+}

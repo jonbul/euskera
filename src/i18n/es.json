@@ -1,0 +1,38 @@
+{
+  "app.title": "Aprende Euskera - Verbos trinkoak",
+  "app.intro": "Página para estudiar y practicar las formas de los verbos trinkoak en NOR y NORK (presente y pasado). Elige la sección y el modo.",
+  "tabs.nor": "NOR",
+  "tabs.nork": "NORK",
+  "mode.study": "Estudio",
+  "mode.practice": "Ejercicio",
+  "controls.showAnswers": "Mostrar soluciones",
+  "table.pronouns": "Pronombres",
+  "table.singular": "Singular",
+  "table.plural": "Plural",
+  "summary.correct": "Correctas: {correct} / {total}",
+  "summary.reset": "Reiniciar",
+  "footer.source": "Fuente de datos: formas proporcionadas por el usuario. Última actualización 2025-11-09.",
+
+  "pronoun.Ni": "Yo",
+  "pronoun.Zu": "Tú",
+  "pronoun.Bera": "Él/Ella",
+  "pronoun.Gu": "Nosotros/as",
+  "pronoun.Zuek": "Vosotros/as",
+  "pronoun.Haiek": "Ellos/as",
+  "pronoun.Nik": "Yo",
+  "pronoun.Zuk": "Tú",
+  "pronoun.Berak / Hurak": "Él/Ella",
+  "pronoun.Guk": "Nosotros/as",
+
+  "nor.orainaldia.title": "NOR - Verbos trinkoak (Presente)",
+  "nor.lehenaldia.title": "NOR - Verbos trinkoak (Pasado)",
+  "nork.orainaldia.ukan_eduki_jakin.title": "NORK - Verbos trinkoak (Presente) - Ukan / Eduki / Jakin",
+  "nork.orainaldia.ekarri_eraman.title": "NORK - Verbos trinkoak (Presente) - Ekarri / Eraman",
+  "nork.lehenaldia.ukan_eduki_jakin.title": "NORK - Verbos trinkoak (Pasado) - Ukan / Eduki / Jakin",
+  "nork.lehenaldia.ekarri_eraman.title": "NORK - Verbos trinkoak (Pasado) - Ekarri / Eraman",
+
+  "theme.label": "Tema",
+  "theme.light": "Modo claro",
+  "theme.dark": "Modo oscuro",
+  "theme.toggle": "Cambiar tema"
+}
